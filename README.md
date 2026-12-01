@@ -37,7 +37,7 @@ De setup kijkt zelf wat er is en past zich daarop aan. Zonder uv werkt de scan o
 In Claude Code:
 
 ```
-/plugin marketplace add <github-gebruiker>/<repo>
+/plugin marketplace add Dip3054/vacaturescan
 /plugin install vacaturescan@vacaturescan
 ```
 
