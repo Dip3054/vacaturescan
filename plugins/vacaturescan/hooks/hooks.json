@@ -1,0 +1,17 @@
+{
+  "description": "vacaturescan: meldt bij de start van een sessie alleen of de setup nog moet gebeuren. Leest één bestand, schrijft niets, maakt geen netwerkverbinding.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/start.sh\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

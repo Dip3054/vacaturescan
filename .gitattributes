@@ -1,0 +1,5 @@
+# Regeleindes altijd LF in de repo; shellscripts ook LF in de werkmap,
+# anders breekt de starthook op Windows ("exit 0\r").
+* text=auto eol=lf
+*.sh text eol=lf
+*.png binary

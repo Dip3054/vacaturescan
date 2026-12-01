@@ -1,0 +1,21 @@
+{
+  "name": "vacaturescan",
+  "owner": {
+    "name": "vacaturescan"
+  },
+  "metadata": {
+    "description": "Vacaturescan voor de Nederlandse arbeidsmarkt: zoekt, leest en beoordeelt vacatures op je eigen zoekprofiel.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "vacaturescan",
+      "source": "./plugins/vacaturescan",
+      "description": "Zoekt nieuwe vacatures op je eigen zoekprofiel, leest ze helemaal, scheidt eisen van pre's, rekent reistijd en netto uit en houdt een register en rondelog bij. Met een begeleide eerste setup. Solliciteert en verstuurt nooit iets.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["vacatures", "werk zoeken", "sollicitatie", "nederland"]
+    }
+  ]
+}

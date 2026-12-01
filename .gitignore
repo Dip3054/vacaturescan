@@ -1,0 +1,25 @@
+# Persoonlijke instellingen en gegevens horen nooit in deze repo
+.claude/
+vacaturescan-config.md
+Zoekprofiel.md
+!plugins/vacaturescan/skills/vacaturescan/templates/Zoekprofiel.md
+Vacature-register.md
+!plugins/vacaturescan/skills/vacaturescan/templates/Vacature-register.md
+Rondelog.md
+!plugins/vacaturescan/skills/vacaturescan/templates/Rondelog.md
+Sollicitaties.md
+!plugins/vacaturescan/skills/vacaturescan/templates/Sollicitaties.md
+Scanpagina.html
+Scanruns/
+*.pdf
+*.docx
+.env
+.env.*
+
+# Systeem en editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+__pycache__/
